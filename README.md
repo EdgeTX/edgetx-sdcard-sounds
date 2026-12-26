@@ -77,7 +77,7 @@ Audio files for [Yaapu Telemetry Script and Widget](https://github.com/yaapu/Frs
 ### Turkish (tr-TR)
 
 - Generated with Google Gemini 3.8 Flash TTS (AI voice Orus) through [fal.ai](https://fal.ai/models/google/gemini-3.8-flash-tts). Files are in `SOUNDS/tr`. Needs an EdgeTX version with Turkish.
-- Contributed by [Yelaru](https://yelaru.com).
+- Contributed by [@productdevbook](https://github.com/productdevbook) and [Yelaru](https://yelaru.com).
 
 ## Alternatives
 
