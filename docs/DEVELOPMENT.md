@@ -176,6 +176,10 @@ python3 voice-gen-elevenlabs.py
 
 The Korean voice pack was generated with Google Cloud Text-to-Speech (Wavenet-B), as 16-bit PCM WAV, mono, 32 kHz, from `voices/ko-KR.csv` (system phrases) and `voices/ko-KR_scripts.csv` (numbers and script terms). Generation activity can be traced via the public [Google Cloud Logs Console](https://console.cloud.google.com/logs/query?project=tx16s-korean-ver).
 
+### Google Gemini TTS
+
+The Turkish voice pack was generated with Gemini 3.8 Flash TTS, voice Orus, from `voices/tr-TR.csv` and `voices/tr-TR_scripts.csv`, then trimmed and converted with `ffmpeg` to 16-bit PCM WAV, mono, 32 kHz. English terms and abbreviations are written in the CSV the way a Turkish pilot says them.
+
 ## Checks and tests
 
 ```bash

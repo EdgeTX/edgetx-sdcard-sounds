@@ -22,6 +22,7 @@ The currently supported languages are:
 - Russian
 - Spanish
 - Swedish
+- Turkish
 - Ukrainian
 
 The following languages are not yet supported:
@@ -72,6 +73,10 @@ Audio files for [Yaapu Telemetry Script and Widget](https://github.com/yaapu/Frs
 
 - Generated with [ElevenLabs](https://elevenlabs.io/) (voice Sarah, Multilingual v2). Files are in `SOUNDS/pl`.
 - Contributed by [@g0rd0n2007](https://github.com/g0rd0n2007) (#159).
+
+### Turkish (tr-TR)
+
+- Generated with Google Gemini 3.8 Flash TTS (AI voice Orus) through [fal.ai](https://fal.ai/models/google/gemini-3.8-flash-tts). Files are in `SOUNDS/tr`. Needs an EdgeTX version with Turkish.
 
 ## Alternatives
 

@@ -126,6 +126,12 @@
     "directory": "se"
   },
   {
+    "language": "tr-TR",
+    "name": "Turkish Male",
+    "description": "Turkish Male Voice (Google Gemini TTS, Orus)",
+    "directory": "tr"
+  },
+  {
     "language": "uk-UA",
     "name": "Ukrainian Male",
     "description": "Ukrainian Male Voice (uk-UA-OstapNeural)",
